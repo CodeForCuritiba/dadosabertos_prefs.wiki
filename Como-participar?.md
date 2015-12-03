@@ -1,6 +1,6 @@
+##As issues
 [Como usar as issues?](https://guides.github.com/features/issues/)
 
-##As issues
 __Título da issue__
 
 Escrever um título curto mas que descreve bem a funcionalidade esperada
@@ -28,7 +28,7 @@ Se precisar os labels (estado, setores da pref, projetos do Code) podem ser edit
 
 
 
-##Como participar neste Wiki?
+##O Wiki?
 
 [Como participar?](https://guides.github.com/features/wikis/)
 
