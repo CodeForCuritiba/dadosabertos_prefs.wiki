@@ -1,4 +1,3 @@
-_________________________________
 Idealizado por [Code For Brazil](http://www.github.com/CodeForBrazil)
 
 ![Code For Brazil](https://pbs.twimg.com/profile_images/518506241434218497/wn426jie_200x200.jpeg)
