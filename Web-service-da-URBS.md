@@ -5,10 +5,17 @@
 #Web service
 
 getLinhas()
+
 getPontosLinha()
+
 getShapeLinha()
+
 getTrechosItinerarios()
+
 getTabelaVeiculo()
+
 getVeiculosLinha()
+
 getTabelaLinha()
+
 getPois()
