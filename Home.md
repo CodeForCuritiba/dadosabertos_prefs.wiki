@@ -1,3 +1,3 @@
 Bemvindo no Wiki dos dados abertos da Prefs!
 
-Idealizado por @CodeForBrazil
+Idealizado por @Thithi32
