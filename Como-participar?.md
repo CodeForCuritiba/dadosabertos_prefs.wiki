@@ -24,7 +24,7 @@ Os estados das issues são as seguintes:
 * wiki (integrado no wiki)
 
 ###Editar os labels
-Se precisar os labels (estado, setores da pref, projetos do Code) podem ser editadas na página <https://github.com/CodeForBrazil/dadosabertos_prefs/labels>
+Se precisar os labels (estado, setores da pref, projetos do Code) podem ser editados na página <https://github.com/CodeForBrazil/dadosabertos_prefs/labels>
 
 
 
