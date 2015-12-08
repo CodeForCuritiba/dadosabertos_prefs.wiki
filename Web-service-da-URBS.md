@@ -31,15 +31,27 @@ getPois()
 ID NOME NOME ABREVIADO
 
 11 Outros OUT
+
 1 Novo mobiliário NMU
+
 2 Domus DO
+
 3 Chapéu chinês CC
+
 4 Placa em cano PC
+
 5 Placa em poste PP
+
 6 Sem demarcação SM
+
 7 Concreto CONC
+
 8 Fora do padrão FP
+
 10 Plataforma PLATAF
+
 9 Estação tubo TB
+
 41 Linha Turismo LT
+
 21 Especial Madrugueiro EM
