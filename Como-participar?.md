@@ -1,34 +1,48 @@
-##As issues
+#As issues
 [Como usar as issues?](https://guides.github.com/features/issues/)
 
-__Título da issue__
+##Criar uma nova issue
+
+__Quem pode criar uma nova issue?__
+
+Os integrantes do Code For Curitiba precisando de informações ou dados para as soluções desenvolvidas.
+
+__Escolha do título da issue__
 
 Escrever um título curto mas que descreve bem a funcionalidade esperada
 
-__Nome dos sectores da prefeitura__
+Por exemplo: "Acessar as informações de um ponto de ônibus com número do ponto" 
 
-Escolher nos labels os setores da prefeitura ligados a issue
+__Definição dos labels__
 
-__Nome do projeto Code For Curitiba__
+1. Nome dos sectores da prefeitura
 
-Escolher o nome do projeto Code For Curitiba quando esta definido
+Facultativo, escolher nos labels os setores da prefeitura ligados a issue
 
-__Estado da issue__
+Por exemplo: Educação, Transporte Público, etc...
 
-Os estados das issues são as seguintes:
-* novo (a pref não começo a análise)
+2. Nome do projeto Code For Curitiba
+
+Facultativo, escolher o nome do projeto Code For Curitiba quando esta definido
+
+## Análise da prefeitura
+
+Os agentes da prefeitura podem comunicar o avanço e a conclusão da resposta através os seguintes labels:
 * em analise (a pref esta analisando)
 * em disponibilização (a pref esta disponibilizando)
 * resolvido (disponível)
 * recusado (não foi possível disponibilizar)
-* wiki (integrado no wiki)
 
-###Editar os labels
-Se precisar os labels (estado, setores da pref, projetos do Code) podem ser editados na página <https://github.com/CodeForBrazil/dadosabertos_prefs/labels>
+## Fechar uma issue
 
+Quando uma issue obteve uma resposta definitiva da prefeitura o autor pode fechar a issue.
 
+__Importante:__ quando houver uma nova funcionalidade ou o esclarecimento do funcionamento de um web service, o [wiki](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki) deveria ser completado com as novas informações. Todas issues integrada na wiki pode ser marcada com o label "wiki".
 
-##O Wiki?
+##Editar os labels
+Se precisar os labels (setores da pref, projetos do Code, estatuto) podem ser editados na página <https://github.com/CodeForBrazil/dadosabertos_prefs/labels>
+
+#O Wiki?
 
 [Como participar?](https://guides.github.com/features/wikis/)
 
