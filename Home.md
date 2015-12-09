@@ -4,7 +4,7 @@ Bemvindo no Wiki dos dados abertos da Prefs!
 
 [Como participar?](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki/Como-participar%3F)
 
-#Web services
+#Lista dos dados abertos
 
 [Web service da URBS](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki/Web-service-da-URBS)
 
