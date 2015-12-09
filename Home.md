@@ -1,4 +1,4 @@
-Bemvindo no Wiki dos dados abertos da Prefs!
+Bemvindo no Wiki dos dados abertos da Prefeitura de Curitiba!
 
 <http://www.curitiba.pr.gov.br/dadosabertos/consulta>
 
