@@ -27,17 +27,19 @@ Facultativo, escolher o nome do projeto Code For Curitiba quando esta definido
 
 ## Análise da prefeitura
 
-Os agentes da prefeitura podem comunicar o avanço e a conclusão da resposta através os seguintes labels:
-* em analise (a pref esta analisando)
-* em disponibilização (a pref esta disponibilizando)
-* resolvido (disponível)
-* recusado (não foi possível disponibilizar)
+Os agentes da prefeitura podem comunicar o avanço e a conclusão da resposta nos comentários e através dos seguintes labels:
+* "em analise" (a pref esta analisando)
+* "em disponibilização" (a pref esta resolvendo a issue)
+* "resolvido" (disponível)
+* "recusado" (não foi possível disponibilizar)
 
 ## Fechar uma issue
 
 Quando uma issue obteve uma resposta definitiva da prefeitura o autor pode fechar a issue.
 
-__Importante:__ quando houver uma nova funcionalidade ou o esclarecimento do funcionamento de um web service, o [wiki](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki) deveria ser completado com as novas informações. Todas issues integrada na wiki pode ser marcada com o label "wiki".
+__Importante:__ 
+
+Quando houver uma nova funcionalidade ou o esclarecimento do funcionamento de um web service, o [wiki](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki) deveria ser completado com as novas informações. Todas issues integrada na wiki pode ser marcada com o label "wiki".
 
 ##Editar os labels
 Se precisar os labels (setores da pref, projetos do Code, estatuto) podem ser editados na página <https://github.com/CodeForBrazil/dadosabertos_prefs/labels>
