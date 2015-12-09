@@ -15,13 +15,13 @@ Por exemplo: "Acessar as informações de um ponto de ônibus com número do pon
 
 __Definição dos labels__
 
-1. Nome dos sectores da prefeitura
+1- Nome dos sectores da prefeitura
 
 Facultativo, escolher nos labels os setores da prefeitura ligados a issue
 
 Por exemplo: Educação, Transporte Público, etc...
 
-2. Nome do projeto Code For Curitiba
+2- Nome do projeto Code For Curitiba
 
 Facultativo, escolher o nome do projeto Code For Curitiba quando esta definido
 
