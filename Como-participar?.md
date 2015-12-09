@@ -1,3 +1,5 @@
+Primeiro criar uma conta Github: [Join](https://github.com/join)
+
 #Nas issues
 [Como usar as issues?](https://guides.github.com/features/issues/)
 
