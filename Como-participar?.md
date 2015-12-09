@@ -5,7 +5,7 @@ Primeiro criar uma conta Github: [Join](https://github.com/join)
 
 ##Criar uma nova issue
 
-__Quem pode criar uma nova issue?__
+__Quem cria uma nova issue?__
 
 Os integrantes do Code For Curitiba precisando de informações ou dados para seus desenvolvimentos.
 
