@@ -1,4 +1,4 @@
-#As issues
+#Nas issues
 [Como usar as issues?](https://guides.github.com/features/issues/)
 
 ##Criar uma nova issue
@@ -42,7 +42,7 @@ __Importante:__ quando houver uma nova funcionalidade ou o esclarecimento do fun
 ##Editar os labels
 Se precisar os labels (setores da pref, projetos do Code, estatuto) podem ser editados na página <https://github.com/CodeForBrazil/dadosabertos_prefs/labels>
 
-#O Wiki?
+#No Wiki?
 
 [Como participar?](https://guides.github.com/features/wikis/)
 
