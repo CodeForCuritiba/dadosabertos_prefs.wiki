@@ -5,7 +5,7 @@
 
 __Quem pode criar uma nova issue?__
 
-Os integrantes do Code For Curitiba precisando de informações ou dados para as soluções desenvolvidas.
+Os integrantes do Code For Curitiba precisando de informações ou dados para seus desenvolvimentos.
 
 __Escolha do título da issue__
 
