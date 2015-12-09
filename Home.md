@@ -6,3 +6,12 @@ Bemvindo no Wiki dos dados abertos da Prefs!
 
 [Web service da URBS](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki/Web-service-da-URBS)
 
+#Novas Bases
+
+- Sistema 156 - Novos dados na base;
+- Sistema E-Saude - 4 Bases contendo informações, classificadas por Profissionais da SMS;
+- Feiras Curitiba;
+- Legisladoc - Sistema de documentação legislativa de Curitiba;
+- SiGesGuarda - Sistema de ocorrências da Guarda Municipal de Curitiba;
+- Aprendere Corporativo - Sistema de capacitação de servidores da PMC e da Comunidade de Curitiba e Região metropolitana
+- Estágio - Oportunidade de estágios da PMC (Web Service)
