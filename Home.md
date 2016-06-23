@@ -2,7 +2,7 @@ Bemvindo no Wiki dos dados abertos da Prefeitura de Curitiba!
 
 <http://www.curitiba.pr.gov.br/dadosabertos/consulta>
 
-[Como participar?](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki/Como-participar%3F)
+[COMO PARTICIPAR?](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki/Como-participar%3F)
 
 #Lista dos dados abertos
 
