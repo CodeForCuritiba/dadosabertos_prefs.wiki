@@ -32,6 +32,7 @@ Facultativo, escolher o nome do projeto Code For Curitiba quando esta definido
 Os agentes da prefeitura podem comunicar o avanço e a conclusão da resposta nos comentários e através dos seguintes labels:
 * "em analise" (a pref esta analisando)
 * "em disponibilização" (a pref esta resolvendo a issue)
+* "pausado" (possibilidade de disponibilização mas tem que prosseguir o trabalho com a prefeitura)
 * "resolvido" (disponível)
 * "recusado" (não foi possível disponibilizar)
 
