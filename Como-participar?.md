@@ -35,6 +35,7 @@ Os agentes da prefeitura podem comunicar o avanço e a conclusão da resposta no
 * "pausado" (possibilidade de disponibilização mas tem que prosseguir o trabalho com a prefeitura)
 * "resolvido" (disponível)
 * "recusado" (não foi possível disponibilizar)
+* "inválido" (pedido incompleto ou não desatualizado)
 
 ## Fechar uma issue
 
