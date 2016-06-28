@@ -17,3 +17,7 @@ Bemvindo no Wiki dos dados abertos da Prefeitura de Curitiba!
 - SiGesGuarda - Sistema de ocorrências da Guarda Municipal de Curitiba;
 - Aprendere Corporativo - Sistema de capacitação de servidores da PMC e da Comunidade de Curitiba e Região metropolitana
 - Estágio - Oportunidade de estágios da PMC (Web Service)
+- Ciclovias \([via IPPUC](http://ippuc.org.br/geodownloads/geo.htm)\)
+  - [Ciclovia Oficial](http://ippuc.org.br/geodownloads/SHAPES/CICLOVIA_OFICIAL.zip)
+  - [Ciclorrotas] (http://ippuc.org.br/geodownloads/SHAPES/CICLORROTA.zip)
+  - formato ShapeFile
