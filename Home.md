@@ -7,7 +7,7 @@ Bemvindo no Wiki dos dados abertos da Prefeitura de Curitiba!
 #Lista dos dados abertos
 
 - [Web service da URBS](https://github.com/CodeForBrazil/dadosabertos_prefs/wiki/Web-service-da-URBS)
-- Ciclovias \([via IPPUC](http://ippuc.org.br/geodownloads/geo.htm)\)
+- [Serviços Georeferenciados IPPUC](http://ippuc.org.br/geodownloads/geo.htm)
   - [Ciclovia Oficial](http://ippuc.org.br/geodownloads/SHAPES/CICLOVIA_OFICIAL.zip)
   - [Ciclorrotas] (http://ippuc.org.br/geodownloads/SHAPES/CICLORROTA.zip)
   - formato ShapeFile
